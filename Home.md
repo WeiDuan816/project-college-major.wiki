@@ -5,10 +5,10 @@ Team Members:
 * Matthew Leviten 
 * Julianne Mendoza
 
-Info-201: Technical Foundations of Informatics 
-The Information School 
-University of Washington 
-Autumn 2019 
+Info-201: Technical Foundations of Informatics                                                                           
+ The Information School                                                                                            
+ University of Washington                                                                                             
+ Autumn 2019
 
 ## 1.0 Introduction 
 _1.1 Problem Situation._
