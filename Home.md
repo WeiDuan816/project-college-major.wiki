@@ -53,7 +53,7 @@ Matthew: I want to see how our team can use R and our other resources to take a 
 
 Wei: my personal goal is to learn how we can use R as well as other tools to produce an analysis, given the necessary data; how we can make the analysis visual and easy-understanding. My role is to help the team to achieve our goal by writing codes, giving feedback and making improvements.
 
-Katie
+Katie: I want to learn how we can use the R language in order to create an interesting way to look at this dataset. My role it to help bring out ideas together into one cohesive project and write code and help overall design an interesting project.
 
 Julianne: My personal goal is to be able to analyze data and create data visualizations that are both clear and concise. My role is to contribute to the group assignment through writing code and also helping with the appearance of our final project. 
 
