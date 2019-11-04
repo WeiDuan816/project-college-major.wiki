@@ -1,5 +1,4 @@
-# <project title>
-# Project: <code name>
+# Project College Major
 Team Members: 
 * Wei Duan
 * Kathleen Dolan
@@ -62,9 +61,12 @@ c. Communication commitment
 Our communication is mainly through group chat and weekly meetings. We all will be responsive and respectful to each other, and discuss projects and problems with open minds.
 
 d. Feedbacks and communication challenges
-We will give constructive feedback to each other, and figure out ways to solve problems as a team. During weekly meetings, we will review what we have done in the past week and how we did, and also evaluate what aspects we can still make improvements. In addition, we will also distribute the tasks and work for each team member for the next stages of the project. 
+We will give constructive feedback to each other, and figure out ways to solve problems as a team. During weekly meetings, we will review what we have done in the past week and how we did, and also evaluate what aspects we can still make improvements. Besides, we will also distribute the tasks and work for each team member for the next stages of the project. 
 
 ## 6.0 Questions for Teaching Team
 NA
 
 ##  7.0 References
+[1] Major categories are from Carnevale et al, "What's It Worth?: The Economic Value of College Majors." Georgetown University Center on Education and the Workforce, 2011. http://cew.georgetown.edu/whatsitworth
+
+[2] The Economic Guide To Picking A College Major https://fivethirtyeight.com/features/the-economic-guide-to-picking-a-college-major/
