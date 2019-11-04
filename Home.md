@@ -39,9 +39,9 @@ Graduate student majors dataset
 
 ## 5.0 Team Work Commitment
 
-* Weekly time: 2:00 pm - 4:00 pm every Saturday
+a. Weekly time: 2:00 pm - 4:00 pm every Saturday
 
-* Individual goals and roles
+b. Individual goals and roles
 
 Matthew: I want to see how our team can use R and our other resources to take a dataset and create a complete analysis and report. It will be exciting to see a project that we make from start to finish. My personal roles involve ideation, communication/planning, and helping write code to analyze the data.
 
@@ -51,10 +51,10 @@ Katie
 
 Julianne: My personal goal is to be able to analyze data and create data visualizations that are both clear and concise. My role is to contribute to the group assignment through writing code and also helping with the appearance of our final project. 
 
-* Communication commitment
+c. Communication commitment
 Our communication is mainly through group chat and weekly meetings. We all will be responsive and respectful to each other, and discuss projects and problems with open minds.
 
-* Feedbacks and communication challenges
+d. Feedbacks and communication challenges
 We will give constructive feedback to each other, and figure out ways to solve problems as a team. During weekly meetings, we will review what we have done in the past week and how we did, and also evaluate what aspects we can still make improvements. In addition, we will also distribute the tasks and work for each team member for the next stages of the project. 
 
 ## 6.0 Questions for Teaching Team
