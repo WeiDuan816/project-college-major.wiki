@@ -36,6 +36,7 @@ Graduate student majors dataset
 * This dataset provides information about both recently graduated college students and those attending graduate school. It provides information about their majors and their employment status. It has 59,233,874 observations and 22 attributes. View the dataset [here.](https://github.com/fivethirtyeight/data/blob/master/college-majors/grad-students.csv)
 
 ## 4.0 Information Visualizations 
+* A representation of female to male ratios overall on a bar graph then the female to male ratios of popular college majors next to this in comparison. This works by showing how the distribution of genders differs major to major compared to the stat most people look at to determine equal gender representation.
 
 ## 5.0 Team Work Commitment
 
