@@ -38,7 +38,11 @@ Graduate student majors dataset
 ## 4.0 Information Visualizations 
 * A representation of female to male ratios overall on a bar graph then the female to male ratios of popular college majors next to this in comparison. This works by showing how the distribution of genders differs major to major compared to the stat most people look at to determine equal gender representation.
 
+![Picture1](https://github.com/WeiDuan816/project-college-major/blob/master/images/Picture1.jpg)
+
 * Venn diagrams representing the ratio of majors and nonmajors that ended up in specific careers that correlate to undergraduate majors like computer science, and business. This works by showing the spread of whether or not people need to major in the discipline during their college studies.
+
+![Picture2](https://github.com/WeiDuan816/project-college-major/blob/master/images/Picture2.jpg)
 
 ## 5.0 Team Work Commitment
 
