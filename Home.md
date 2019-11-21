@@ -29,35 +29,35 @@ Is the hierarchy consistent between income and unemployment rate or do some majo
 
 
 ## 3.0 Possible data sets 
-College majors dataset 
-* This dataset provides information about recently graduated college students, their majors, and their employment status. It has 79,668,7996 observations and 11 attributes. View the dataset [here.](https://github.com/fivethirtyeight/data/blob/master/college-majors/all-ages.csv)
+* _College majors dataset_
+This dataset provides information about recently graduated college students, their majors, and their employment status. It has 79,668,7996 observations and 11 attributes. View the dataset [here.](https://github.com/fivethirtyeight/data/blob/master/college-majors/all-ages.csv)
 
-Graduate student majors dataset 
-* This dataset provides information about both recently graduated college students and those attending graduate school. It provides information about their majors and their employment status. It has 59,233,874 observations and 22 attributes. View the dataset [here.](https://github.com/fivethirtyeight/data/blob/master/college-majors/grad-students.csv)
+* _Graduate student majors dataset_
+This dataset provides information about both recently graduated college students and those attending graduate school. It provides information about their majors and their employment status. It has 59,233,874 observations and 22 attributes. View the dataset [here.](https://github.com/fivethirtyeight/data/blob/master/college-majors/grad-students.csv)
 
-* Who created it?
+* _Who created it?_
 The dataset was collected and organized by the United States' Census Bureau.
 
-* Why was it created?
+* _Why was it created?_
 A college degree is never a guarantee of economic success. But researchers believe that through careful choice of major, students can take at least some steps toward boosting their odds. Research has also shown that many schools do little push students to make informed choices about what to study.
 
-* Where did you access it?
+* _Where did you access it?_
 The data can be downloaded from the website - census.gov, and we accessed through GitHub.
 Please see [here.](https://github.com/fivethirtyeight/data/tree/master/college-majors)
 
-* What represents an “observation”?
+* _What represents an “observation”?_
 Each observation represents a specific major, which contains information including the number of people, employment, income earnings, etc.
 
-* What “variables” does each observation have?
+* _What “variables” does each observation have?_
 Specific majors, major categories, number of people employed and unemployed, and median, 25th percentile, 75th percentile income earnings. In addition,  graduate students dataset also has comparable data values for people who do not have a graduate degree.
 
-* How big is the data set? If it is a subset of a larger data set, how was the sub-set created?
+* _How big is the data set? If it is a subset of a larger data set, how was the sub-set created?_
 The college major dataset contains 79,668,7996 observations and 11 attributes, and the graduate student dataset contains 59,233,874 observations and 22 attributes.
 
-* If the data set represents people, who have been included and who has been excluded?
+* _If the data set represents people, who have been included and who has been excluded?_
 Undergraduate and graduate students were included.
 
-* Data Wrangling 
+* _Data Wrangling_
 We grouped the dataset by major category first and then calculated the unemployment rate for each major category.
 
 
@@ -79,14 +79,14 @@ Our application is split into sections using the navigation bar. The home page p
 Our code is currently organized so that the app, our CSV file, and our readme are all in the root directory. Any images that we may possibly use in the future will be held in the images folder. Using our data visualizations, we hope to answer the question of if the currently existing hierarchy of majors is justified through the data. 
 
 ## 6.0 Conclusion
-* The strengths and weaknesses of the project
+* _The strengths and weaknesses of the project_
 There are other potential confounding variables. For example, it has been well documented that there is a wage gap between men and women, so a major that is predominantly male would most likely have a greater average income than the same exact major if it were majority female. Additionally, race and national origin has a similar effect, as some races are more likely to get paid more or hired than other races. The hope is that using a large dataset would help eliminate these effects, but if a major has a different race composition than another major, it could have an effect on the results.
 
-* The main lessons that you learned
+* _The main lessons that you learned_
 There are indeed income disparities between different majors or major subjects. 
 There are also employment disparities between different majors or major subjects.
 
-* The future work that you or someone else might pursue
+* _The future work that you or someone else might pursue_
 Evaluating and analyzing different majors while taking into account the various confounding factors. Additionally, looking at potential market fluctuations that influence the supply and demand for specific jobs or majors. These fluctuations could come from many different trends including technology, improved education, global warming, and other social, scientific, and political trends.
 
 ## Acknowledgements
@@ -114,7 +114,8 @@ NA
 | P75th  | 75th percentile of earnings  | double  | ratio  |
 
 ## Appendix 2: Reflections 
-* Wei
+* Wei:
+
 In P2, I learned how to build an interactive app with shiny, as well as how to combine and utilize different packages to produce the interactive design. I think to work with all other team members on how we wanted to present the visualization and on how we were to build it was very helpful. As a coder, I get to communicate with others about how other people approach the problem, because in other individual assignments, most of the time we did the work individually, and didn’t have many opportunities to read and discuss others’ codes and logics. As a thinker, I helped the group brainstorm how we were going to structure the app and how we wanted to present the graphs. As a result, we decided to include a default graph, against which users can choose different major categories to compare. So far, I think we are doing great on the project and haven’t encountered anything frustrating yet.
 
 * Kathleen
@@ -122,9 +123,9 @@ In P2, I learned how to build an interactive app with shiny, as well as how to c
 * Julianne 
 
 ## Appendix 3: Use of Envisioning Cards
-* Choose Desired Values
+* _Choose Desired Values_
 This is a strength of our dataset because the dataset is very closely tied to our question of interest. Thus, I believe this dataset included everything we needed for this project.
 
-* Adaptation
+* _Adaptation_
 One of the weaknesses is that people may change in the future, this project and its conclusion may be susceptible to long-term variation. Economically successful majors may not be the same case decades later. 
 
