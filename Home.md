@@ -138,6 +138,8 @@ NA
 In P2, I learned how to build an interactive app with shiny, as well as how to combine and utilize different packages to produce the interactive design. I think to work with all other team members on how we wanted to present the visualization and on how we were to build it was very helpful. As a coder, I get to communicate with others about how other people approach the problem, because in other individual assignments, most of the time we did the work individually, and didn’t have many opportunities to read and discuss others’ codes and logics. As a thinker, I helped the group brainstorm how we were going to structure the app and how we wanted to present the graphs. As a result, we decided to include a default graph, against which users can choose different major categories to compare. So far, I think we are doing great on the project and haven’t encountered anything frustrating yet.
 
 * Kathleen
+
+In the p2 part of the project I learned how to construct the frame of a app with shiny and set a good framework in order to make building the app much easier. I specifically learned how to work on my individual part of the app and integrate it into the whole project well. I learned this is done best by communicating in person on the big layout ideas and then working individually with a good understanding of this. This is an important idea to learn as I continue to code. We thought out the best way to approach the layout of our app and then broke it down into the necessary parts. I think the project is going well and we are learning how to work together as a team.
 * Mathew
 * Julianne 
 
@@ -149,4 +151,3 @@ This is a strength of our dataset because the dataset is very closely tied to ou
 * _Adaptation_
 
 One of the weaknesses is that people may change in the future, this project and its conclusion may be susceptible to long-term variation. Economically successful majors may not be the same case decades later. 
-
