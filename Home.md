@@ -97,3 +97,19 @@ NA
 
 [2] The Economic Guide To Picking A College Major https://fivethirtyeight.com/features/the-economic-guide-to-picking-a-college-major/
 
+## Appendix 1: Data Dictionary
+
+| Variable Name  | Description  |  Data Type | Measurement Type  |
+|----------------|--------------|------------|-------------------|
+| Major_code  | Major code, FO1DP in ACS PUMS  | integer  | nominal  |
+| Major  | Major description  | character  | nominal  |
+| Major_category  | Category of major from Carnevale et al  | character  | nominal  |
+| Total  | Total number of people with major  | integer  | ratio  |
+| Employed  | Number unemployed (ESR == 3)  | integer  | ratio |
+| Employed_full_time_year_round  | Employed at least 50 weeks (WKW == 1) and at least 35 hours (WKHP >= 35)  | integer  | ratio  |
+| Unemployed  | Number unemployed (ESR == 3)  | integer  | ratio  |
+| Unemployment_rate  | Unemployed / (Unemployed + Employed)  | double  | ratio  |
+| Median  | Median earnings of full-time, year-round workers  | integer  |  ratio |
+| P25th  | 25th percentile of earnings  | integer  | ratio  |
+| P75th  | 75th percentile of earnings  | double  | ratio  |
+
