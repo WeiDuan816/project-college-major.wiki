@@ -113,3 +113,18 @@ NA
 | P25th  | 25th percentile of earnings  | integer  | ratio  |
 | P75th  | 75th percentile of earnings  | double  | ratio  |
 
+## Appendix 2: Reflections 
+* Wei
+In P2, I learned how to build an interactive app with shiny, as well as how to combine and utilize different packages to produce the interactive design. I think to work with all other team members on how we wanted to present the visualization and on how we were to build it was very helpful. As a coder, I get to communicate with others about how other people approach the problem, because in other individual assignments, most of the time we did the work individually, and didn’t have many opportunities to read and discuss others’ codes and logics. As a thinker, I helped the group brainstorm how we were going to structure the app and how we wanted to present the graphs. As a result, we decided to include a default graph, against which users can choose different major categories to compare. So far, I think we are doing great on the project and haven’t encountered anything frustrating yet.
+
+* Kathleen
+* Mathew
+* Julianne 
+
+## Appendix 3: Use of Envisioning Cards
+* Choose Desired Values
+This is a strength of our dataset because the dataset is very closely tied to our question of interest. Thus, I believe this dataset included everything we needed for this project.
+
+* Adaptation
+One of the weaknesses is that people may change in the future, this project and its conclusion may be susceptible to long-term variation. Economically successful majors may not be the same case decades later. 
+
