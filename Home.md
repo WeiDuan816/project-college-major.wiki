@@ -143,6 +143,7 @@ In the p2 part of the project I learned how to construct the frame of a app with
 * Mathew
 * Julianne 
 
+In the p2 part of the project I was able to learn how to work together with a team to create a shiny app. In particular, I learned how to deal with merge conflicts and how to turn our prototypes into reality through code. At first, it was overwhelming to think about how to tackle such a big project. However, being able to take things little by little by first planning out the layout and our visualizations before implementing it into code was a huge help. It also helped to meet with my group members to coordinate who was going to do what to avoid merge conflicts. This project pushed me to learn how to work efficiently with others using Git. It also helped me learn good strategies for learning how to code certain things that were never discussed in class.
 ## Appendix 3: Use of Envisioning Cards
 * _Choose Desired Values_
 
