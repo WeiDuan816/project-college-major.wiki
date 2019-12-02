@@ -77,11 +77,11 @@ We grouped the dataset by major category first and then calculated the unemploym
 
 
 ## 4.0 Information Visualizations 
-* A representation of female to male ratios overall on a bar graph then the female to male ratios of popular college majors next to this in comparison. This works by showing how the distribution of genders differs major to major compared to the stat most people look at to determine equal gender representation.
+* （Employment Pic）This bar graph shows the unemployment rate for each major category. 
 
 ![Picture1](https://github.com/WeiDuan816/project-college-major/blob/master/images/Picture1.jpg)
 
-* Venn diagrams representing the ratio of majors and nonmajors that ended up in specific careers that correlate to undergraduate majors like computer science, and business. This works by showing the spread of whether or not people need to major in the discipline during their college studies.
+* (Income Level Pic) This bar graph shows the income level for each major category.
 
 ![Picture2](https://github.com/WeiDuan816/project-college-major/blob/master/images/Picture2.jpg)
 
@@ -139,11 +139,11 @@ In P2, I learned how to build an interactive app with shiny, as well as how to c
 
 * Kathleen
 
-In the p2 part of the project I learned how to construct the frame of a app with shiny and set a good framework in order to make building the app much easier. I specifically learned how to work on my individual part of the app and integrate it into the whole project well. I learned this is done best by communicating in person on the big layout ideas and then working individually with a good understanding of this. This is an important idea to learn as I continue to code. We thought out the best way to approach the layout of our app and then broke it down into the necessary parts. I think the project is going well and we are learning how to work together as a team.
+In the p2 part of the project I learned how to construct the frame of an app with shiny and set a good framework in order to make building the app much easier. I specifically learned how to work on my individual part of the app and integrate it into the whole project well. I learned this is done best by communicating in person on the big layout ideas and then working individually with a good understanding of this. This is an important idea to learn as I continue to code. We thought out the best way to approach the layout of our app and then broke it down into the necessary parts. I think the project is going well and we are learning how to work together as a team.
 * Mathew
 * Julianne 
 
-In the p2 part of the project I was able to learn how to work together with a team to create a shiny app. In particular, I learned how to deal with merge conflicts and how to turn our prototypes into reality through code. At first, it was overwhelming to think about how to tackle such a big project. However, being able to take things little by little by first planning out the layout and our visualizations before implementing it into code was a huge help. It also helped to meet with my group members to coordinate who was going to do what to avoid merge conflicts. This project pushed me to learn how to work efficiently with others using Git. It also helped me learn good strategies for learning how to code certain things that were never discussed in class.
+In the p2 part of the project, I was able to learn how to work together with a team to create a shiny app. In particular, I learned how to deal with merge conflicts and how to turn our prototypes into reality through code. At first, it was overwhelming to think about how to tackle such a big project. However, being able to take things little by first planning out the layout and our visualizations before implementing it into code was a huge help. It also helped to meet with my group members to coordinate who was going to do what to avoid merge conflicts. This project pushed me to learn how to work efficiently with others using Git. It also helped me learn good strategies for learning how to code certain things that were never discussed in class.
 ## Appendix 3: Use of Envisioning Cards
 * _Choose Desired Values_
 
