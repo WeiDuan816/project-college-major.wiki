@@ -30,7 +30,6 @@ We will address the problem by visualizing how different majors correlate to aft
 ## 2.0 Research Questions 
 
 How does college major (or college major category) affect the unemployment rate and income, and is there a hierarchy?
-Is the hierarchy consistent between income and unemployment rate or do some majors make more money at the risk of not securing a job?
 
 
 ## 3.0 Possible data sets 
@@ -77,11 +76,11 @@ We grouped the dataset by major category first and then calculated the unemploym
 
 
 ## 4.0 Information Visualizations 
-* （Employment Pic）This bar graph shows the unemployment rate for each major category. 
+* This graph plots the employment opportunity disparity among different majors by contrasting the unemployment rates. This graph answers the first part of our research question. The jobs with high unemployment rates (arts, communications and journalism, interdisciplinary, social science, and psychology) are typically thought of as lower hierarchy majors. However, the jobs with low unemployment rates (agriculture, education, health, physical sciences) aren't typically thought of as higher hierarchy majors.
 
 ![Picture1](https://github.com/WeiDuan816/project-college-major/blob/master/images/Vis1.png)
 
-* (Income Level Pic) This bar graph shows the income level for each major category.
+* This graph plots the income level disparity among different majors by showing average median income levels. As shown in our second data visualization, income disparity exists between majors. Our visualization also shows that, generally, the stereotype of certain majors (especially those in STEM or Business) making more money than Humanities and Arts majors does actually hold true. Humanities and Arts majors have amongst the lowest ranking average incomes, which are $43,000 and $43,525 respectively. 
 
 ![Picture2](https://github.com/WeiDuan816/project-college-major/blob/master/images/Vis2.png)
 
