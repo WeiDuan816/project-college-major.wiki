@@ -79,11 +79,11 @@ We grouped the dataset by major category first and then calculated the unemploym
 ## 4.0 Information Visualizations 
 * （Employment Pic）This bar graph shows the unemployment rate for each major category. 
 
-![Picture1](https://github.com/WeiDuan816/project-college-major/blob/master/images/Picture1.jpg)
+![Picture1](https://github.com/WeiDuan816/project-college-major/blob/master/images/Vis1.png)
 
 * (Income Level Pic) This bar graph shows the income level for each major category.
 
-![Picture2](https://github.com/WeiDuan816/project-college-major/blob/master/images/Picture2.jpg)
+![Picture2](https://github.com/WeiDuan816/project-college-major/blob/master/images/Vis2.png)
 
 ## 5.0 Technical description of Shiny application
 
